@@ -2,7 +2,7 @@
 
 Welcome to the CDN SpeedGame Contest. The Christian Developers Network has hosted this event annually since 2006. The goal of this contest is to develop a game in a few weeks based on a Christian theological or Bible verse theme. All of the winners will be posted here along with download links and instructions to install and play the games.
 
-### [Event Winners](https://github.com/CDNSpeedgames/2017/releases)<h3>
+### [Games Submitted](https://github.com/CDNSpeedgames/2017/releases)<h3>
 ### [Source Code](https://github.com/CDNSpeedgames/2017)<h3>
 ### [Contest Rules](https://docs.google.com/document/d/1aQZTYu9CBiK1vVCiU7OPa63qbqlaJiVctuEfokFIUfY/edit?fref=gc)<h3>
 
